@@ -5,6 +5,7 @@
 - [math-history-test](https://github.com/yuuki7/math-history-test) - History of mathematics
 - [math-test](https://github.com/yuuki7/math-test) - Computer algebra system in TypeScript
 - [sheetmusic](https://github.com/yuuki7/sheetmusic) - Sheet music collection
+- [shogi-js-test](https://github.com/yuuki7/shogi-js-test) - [WIP] TypeScript shogi library: legal move generation, mate/brinkmate/threatmate detection, KIF/CSV/SFEN conversion
 - [shogi-test](https://github.com/yuuki7/shogi-test) - Solver for small shogi variants
 - [wikinder-site-test](https://github.com/yuuki7/wikinder-site-test) - Wikinder site converted from GitHub Wiki
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
