@@ -1,7 +1,7 @@
 - [24](https://github.com/yuuki7/24) - Make 24 puzzle solver without duplicate solutions
 - [data-test](https://github.com/yuuki7/data-test) - Web app that provides data in various categories (integers, kanji, shogi positions, etc.)
 - [flash](https://github.com/yuuki7/flash) - Flash Add Game
-- [freeai-test](https://github.com/yuuki7/freeai-test) - Offline AI harness in web browser
+- [freeai-test](https://github.com/yuuki7/freeai-test) - AI in web browser
 - [github-wiki-js-test](https://github.com/yuuki7/github-wiki-js-test) - TypeScript library for GitHub Wiki
 - [math-history-test](https://github.com/yuuki7/math-history-test) - History of mathematics
 - [math-test](https://github.com/yuuki7/math-test) - Computer algebra system in TypeScript
