@@ -18,6 +18,9 @@
 - [yuuki7](https://github.com/yuuki7/yuuki7) - This repository
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
 - [yuukiposts](https://github.com/yuuki7/yuukiposts) - yuuki's X posts
+
+<!-- -->
+
 - [pokemongo](pokemongo/) - yuuki's Pokémon in Pokémon Go
 - [shogi](shogi/) - Shogi games played by yuuki
 - [songs](songs/) - Songs yuuki can sing
