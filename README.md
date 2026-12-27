@@ -1,3 +1,3 @@
-- [shogi](shogi/) — The Complete Games of yuuki ゆうき全局集
-- [pokemongo](pokemongo/) — yuuki Pokémon Go Archive
-- [songs](songs/) — List of songs yuuki can sing
+- [pokemongo](pokemongo/) — yuuki's Pokémon in Pokémon Go
+- [shogi](shogi/) — Shogi games played by yuuki
+- [songs](songs/) — Songs yuuki can sing
