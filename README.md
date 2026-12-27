@@ -1,3 +1,4 @@
+- [24-test](https://github.com/yuuki7/24-test) - Solver for number making puzzles without duplicate solutions
 - [24](https://github.com/yuuki7/24) - Make 24 puzzle solver without duplicate solutions
 - [data-test](https://github.com/yuuki7/data-test) - Web app that provides data in various categories (integers, kanji, shogi positions, etc.)
 - [flash](https://github.com/yuuki7/flash) - Flash Add Game
