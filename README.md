@@ -4,7 +4,7 @@
 - [github-wiki-js-test](https://github.com/yuuki7/github-wiki-js-test) - TypeScript library for GitHub Wiki
 - [math-history-test](https://github.com/yuuki7/math-history-test) - History of mathematics
 - [math-test](https://github.com/yuuki7/math-test) - Computer algebra system in TypeScript
-- [sheetmusic](https://github.com/yuuki7/sheetmusic) - Sheet music
+- [sheetmusic](https://github.com/yuuki7/sheetmusic) - Sheet music collection
 - [shogi-test](https://github.com/yuuki7/shogi-test) - Solver for small shogi variants
 - [wikinder-site-test](https://github.com/yuuki7/wikinder-site-test) - Wikinder site converted from GitHub Wiki
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
