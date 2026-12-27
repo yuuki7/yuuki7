@@ -5,6 +5,8 @@
 - [github-wiki-js-test](https://github.com/yuuki7/github-wiki-js-test) - TypeScript library for GitHub Wiki
 - [math-history-test](https://github.com/yuuki7/math-history-test) - History of mathematics
 - [math-test](https://github.com/yuuki7/math-test) - Computer algebra system in TypeScript
+- [mathpedia-test](https://github.com/yuuki7/mathpedia-test) - Encyclopedia of mathematics
+- [sheetmusic-test](https://github.com/yuuki7/sheetmusic-test) - LilyPond, MusicXML, ABC converter
 - [shogi-js-test](https://github.com/yuuki7/shogi-js-test) - TypeScript library for shogi
 - [shogi-test](https://github.com/yuuki7/shogi-test) - Solver for small shogi variants
 - [wikinder-site-test](https://github.com/yuuki7/wikinder-site-test) - Wikinder site converted from GitHub Wiki
