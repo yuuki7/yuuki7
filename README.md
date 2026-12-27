@@ -1,26 +1,25 @@
-- [data-test](https://github.com/yuuki7/data-test) - [WIP] Web app that provides data in various categories
-- [freeai-test](https://github.com/yuuki7/freeai-test) - [WIP] FreeAI
-- [github-wiki-js-test](https://github.com/yuuki7/github-wiki-js-test) - [WIP] TypeScript library for GitHub Wiki
-- [math-history-test](https://github.com/yuuki7/math-history-test) - [WIP] History of mathematics
-- [math-test](https://github.com/yuuki7/math-test) - [WIP] Computer algebra system in TypeScript
-- [shogi-test](https://github.com/yuuki7/shogi-test) - [WIP] Solver for small shogi variants
-- [wikinder-site-test](https://github.com/yuuki7/wikinder-site-test) - [WIP] Wikinder site converted from GitHub Wiki
-- [wikinder-test](https://github.com/yuuki7/wikinder-test) - Wikinder
-- [yuuki7](https://github.com/yuuki7/yuuki7) - This repository
+- [24](https://github.com/yuuki7/24) - Make 24 puzzle solver without duplicate solutions
+- [data-test](https://github.com/yuuki7/data-test) - Web app that provides data in various categories (integers, kanji, shogi positions, etc.)
+- [flash](https://github.com/yuuki7/flash) - Flash Add Game
+- [github-wiki-js-test](https://github.com/yuuki7/github-wiki-js-test) - TypeScript library for GitHub Wiki
+- [math-history-test](https://github.com/yuuki7/math-history-test) - History of mathematics
+- [math-test](https://github.com/yuuki7/math-test) - Computer algebra system in TypeScript
+- [sheetmusic](https://github.com/yuuki7/sheetmusic) - Sheet music
+- [shogi-test](https://github.com/yuuki7/shogi-test) - Solver for small shogi variants
+- [wikinder-site-test](https://github.com/yuuki7/wikinder-site-test) - Wikinder site converted from GitHub Wiki
+- [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
 - [yuukiposts](https://github.com/yuuki7/yuukiposts) - yuuki's X posts
 
 <!-- -->
 
-- [24](https://github.com/yuuki7/24) - A Perl script to list "distinct" solutions to the 24 puzzle
-- [calc](https://github.com/yuuki7/calc) - Calculator
-- [countryname](https://github.com/yuuki7/countryname) - Country Name Shiritori God 国名しりとり神
-- [drawpoint](https://github.com/yuuki7/drawpoint) - drawPoint Geometry
-- [flash](https://github.com/yuuki7/flash) - Flash Add Game フラッシュ暗算
-- [kaibun](https://github.com/yuuki7/kaibun) - Japanese palindromes 回文
-- [prime](https://github.com/yuuki7/prime) - C++ primality test, prime number generation, and factorization (elementary)
-- [project-euler](https://github.com/yuuki7/project-euler) - Naive C solutions to Project Euler
-- [sheetmusic](https://github.com/yuuki7/sheetmusic) - Sheet music
-- [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
+- [calc](https://github.com/yuuki7/calc)
+- [countryname](https://github.com/yuuki7/countryname)
+- [drawpoint](https://github.com/yuuki7/drawpoint)
+- [freeai-test](https://github.com/yuuki7/freeai-test)
+- [kaibun](https://github.com/yuuki7/kaibun)
+- [prime](https://github.com/yuuki7/prime)
+- [project-euler](https://github.com/yuuki7/project-euler)
+- [wikinder-test](https://github.com/yuuki7/wikinder-test)
 
 <!-- -->
 
