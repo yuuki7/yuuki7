@@ -1,3 +1,7 @@
-# yuuki Pokémon Go Archive
+# yuuki
 
-[![](https://github.com/user-attachments/assets/9035d589-c07b-4722-bec9-b0da805ec49e)](https://www.pokebattler.com/profiles/1124360)
+Personal data (non-code).
+
+- [shogi](shogi/) — The Complete Games of yuuki ゆうき全局集
+- [pokemongo](pokemongo/) — yuuki Pokémon Go Archive
+- [songs](songs/) — List of songs yuuki can sing
