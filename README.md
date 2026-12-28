@@ -1,4 +1,3 @@
-- [24-test](https://github.com/yuuki7/24-test) - Solver for number making puzzles without duplicate solutions
 - [flash](https://github.com/yuuki7/flash) - Flash Add Game
 - [kaibun-test](https://github.com/yuuki7/kaibun-test) - Japanese palindromes
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
