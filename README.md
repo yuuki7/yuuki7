@@ -1,7 +1,7 @@
 - [countryname-test](https://github.com/yuuki7/countryname-test) - Country name shiritori
 - [flash](https://github.com/yuuki7/flash) - Flash anzan game
 - [kaibun-test](https://github.com/yuuki7/kaibun-test) - Japanese palindromes
-- [kinematics-test](https://github.com/yuuki7/kinematics) - Drawing lines using `drawPoint(x, y)`
+- [kinematics-test](https://github.com/yuuki7/kinematics-test) - Drawing lines using `drawPoint(x, y)`
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
 - [yuukiposts](https://github.com/yuuki7/yuukiposts) - yuuki's X posts
 
