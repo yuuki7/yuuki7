@@ -1,4 +1,4 @@
-- [flash](https://github.com/yuuki7/flash) - Flash anzan mental arithmetic game
+- [flash](https://github.com/yuuki7/flash) - Flash anzan game
 - [kaibun-test](https://github.com/yuuki7/kaibun-test) - Japanese palindromes
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
 - [yuukiposts](https://github.com/yuuki7/yuukiposts) - yuuki's X posts
