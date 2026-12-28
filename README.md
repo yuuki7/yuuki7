@@ -2,6 +2,7 @@
 - [flash](https://github.com/yuuki7/flash) - Flash anzan game
 - [kaibun-test](https://github.com/yuuki7/kaibun-test) - Japanese palindromes
 - [kinematics-test](https://github.com/yuuki7/kinematics-test) - Drawing lines using `drawPoint(x, y)`
+- [project-euler](https://github.com/yuuki7/project-euler) - Naive C solutions to Project Euler
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
 - [yuukiposts](https://github.com/yuuki7/yuukiposts) - yuuki's X posts
 
@@ -9,7 +10,6 @@
 
 - [calc](https://github.com/yuuki7/calc)
 - [prime](https://github.com/yuuki7/prime)
-- [project-euler](https://github.com/yuuki7/project-euler)
 
 <!-- -->
 
