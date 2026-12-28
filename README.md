@@ -1,9 +1,6 @@
 - [24-test](https://github.com/yuuki7/24-test) - Solver for number making puzzles without duplicate solutions
 - [flash](https://github.com/yuuki7/flash) - Flash Add Game
-- [freeai-test](https://github.com/yuuki7/freeai-test) - AI in web browser
-- [github-wiki-js-test](https://github.com/yuuki7/github-wiki-js-test) - TypeScript library for GitHub Wiki
 - [sheetmusic-test](https://github.com/yuuki7/sheetmusic-test) - LilyPond, MusicXML, ABC converter
-- [wikinder-site-test](https://github.com/yuuki7/wikinder-site-test) - Wikinder site converted from GitHub Wiki
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
 - [yuukiposts](https://github.com/yuuki7/yuukiposts) - yuuki's X posts
 
