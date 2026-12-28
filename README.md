@@ -1,5 +1,4 @@
 - [24-test](https://github.com/yuuki7/24-test) - Solver for number making puzzles without duplicate solutions
-- [data-test](https://github.com/yuuki7/data-test) - Web app that provides data in various categories (integers, kanji, shogi positions, etc.)
 - [flash](https://github.com/yuuki7/flash) - Flash Add Game
 - [freeai-test](https://github.com/yuuki7/freeai-test) - AI in web browser
 - [github-wiki-js-test](https://github.com/yuuki7/github-wiki-js-test) - TypeScript library for GitHub Wiki
@@ -18,7 +17,6 @@
 - [prime](https://github.com/yuuki7/prime)
 - [project-euler](https://github.com/yuuki7/project-euler)
 - [sheetmusic](https://github.com/yuuki7/sheetmusic)
-- [wikinder-test](https://github.com/yuuki7/wikinder-test)
 
 <!-- -->
 
