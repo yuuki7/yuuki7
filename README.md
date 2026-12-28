@@ -6,14 +6,12 @@
 
 <!-- -->
 
-- [24](https://github.com/yuuki7/24)
 - [calc](https://github.com/yuuki7/calc)
 - [countryname](https://github.com/yuuki7/countryname)
 - [drawpoint](https://github.com/yuuki7/drawpoint)
 - [kaibun](https://github.com/yuuki7/kaibun)
 - [prime](https://github.com/yuuki7/prime)
 - [project-euler](https://github.com/yuuki7/project-euler)
-- [sheetmusic](https://github.com/yuuki7/sheetmusic)
 
 <!-- -->
 
