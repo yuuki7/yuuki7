@@ -9,10 +9,6 @@
 
 <!-- -->
 
-- [calc](https://github.com/yuuki7/calc)
-
-<!-- -->
-
 - [pokemongo/](pokemongo/) - yuuki's Pokémon in Pokémon Go
 - [shogi/](shogi/) - Shogi games played by yuuki
 - [songs/](songs/) - Songs yuuki can sing
