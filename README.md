@@ -1,3 +1,4 @@
+- [countryname-test](https://github.com/yuuki7/countryname-test)
 - [flash](https://github.com/yuuki7/flash) - Flash anzan game
 - [kaibun-test](https://github.com/yuuki7/kaibun-test) - Japanese palindromes
 - [yuuki7.github.io](https://github.com/yuuki7/yuuki7.github.io) - yuuki's personal site
@@ -6,7 +7,6 @@
 <!-- -->
 
 - [calc](https://github.com/yuuki7/calc)
-- [countryname](https://github.com/yuuki7/countryname)
 - [drawpoint](https://github.com/yuuki7/drawpoint)
 - [prime](https://github.com/yuuki7/prime)
 - [project-euler](https://github.com/yuuki7/project-euler)
